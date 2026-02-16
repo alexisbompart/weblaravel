@@ -17,6 +17,7 @@
                         <li class="nav-item"><a class="nav-link" href="{{ route('inicio') }}">Servicios</a></li>
                         <li class="nav-item"><a class="nav-link" href="{{ route('inicio') }}">Blog</a></li>
                         <li class="nav-item"><a class="nav-link" href="{{ route('inicio') }}">Contacto</a></li>
+                        <li class="nav-item"><a class="nav-link" href="{{ route('login') }}">Acceso</a></li>
                     </ul>
 
 
